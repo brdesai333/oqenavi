@@ -8,24 +8,38 @@
 </head>
 <body>
   <main class="container">
-    <h1>WALK WITH ME</h1>
-    <h2>Global Life Navigator</h2>
-    <p class="tagline">Understand anywhere. Navigate everywhere.</p>
-    <p>Simple guidance for everyday places and services.</p>
-    <label for="language">Choose your language:</label>
+    <h1 id="app-title">WALK WITH ME</h1>
+    <h2 id="app-subtitle">Global Life Navigator</h2>
+    <p class="tagline" id="app-tagline">
+      Understand anywhere. Navigate everywhere.
+    </p>
+    <p id="app-description">
+      Simple guidance for everyday places and services.
+    </p>
+    <label for="language" id="language-label">
+      Choose your language:
+    </label>
     <select id="language">
       <option value="en">English</option>
       <option value="gu">ગુજરાતી</option>
     </select>
-    <h3>Where do you need help?</h3>
-    <button onclick="showGuide('hospital')">Hospital</button>
-    <button onclick="showGuide('airport')">Airport</button>
-    <button onclick="showGuide('transport')">Public Transportation</button>
-    <button onclick="showGuide('government')">Government Office</button>
+    <h3 id="help-heading">Where do you need help?</h3>
+    <button id="hospital-button" onclick="showGuide('hospital')">
+      Hospital
+    </button>
+    <button id="airport-button" onclick="showGuide('airport')">
+      Airport
+    </button>
+    <button id="transport-button" onclick="showGuide('transport')">
+      Public Transportation
+    </button>
+    <button id="government-button" onclick="showGuide('government')">
+      Government Office
+    </button>
     <div id="message">
       Welcome! Choose a place to see simple guidance.
     </div>
   </main>
-<script src="app.js?v=2"></script>
+  <script src="app.js?v=2"></script>
 </body>
 </html>
