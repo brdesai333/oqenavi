@@ -1,0 +1,149 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Walk With Me — Global Life Navigator</title>
+
+  <style>
+
+    body {
+
+      font-family: Arial, sans-serif;
+
+      background: #f2f6fb;
+
+      color: #183153;
+
+      margin: 0;
+
+      padding: 24px;
+
+      text-align: center;
+
+    }
+
+    .container {
+
+      max-width: 600px;
+
+      margin: 30px auto;
+
+      background: white;
+
+      padding: 28px 20px;
+
+      border-radius: 18px;
+
+      box-shadow: 0 4px 18px #00000012;
+
+    }
+
+    h1 { color: #174a7e; }
+
+    .tagline { font-size: 18px; }
+
+    button {
+
+      display: block;
+
+      width: 100%;
+
+      padding: 16px;
+
+      margin: 12px 0;
+
+      border: 0;
+
+      border-radius: 10px;
+
+      background: #174a7e;
+
+      color: white;
+
+      font-size: 17px;
+
+    }
+
+    button:active { background: #0d3155; }
+
+    #message {
+
+      margin-top: 22px;
+
+      padding: 16px;
+
+      background: #eaf3ff;
+
+      border-radius: 10px;
+
+      line-height: 1.6;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <main class="container">
+
+    <h1>WALK WITH ME</h1>
+
+    <h2>Global Life Navigator</h2>
+
+    <p class="tagline">Understand anywhere. Navigate everywhere.</p>
+
+    <p>Simple guidance for everyday places and services.</p>
+
+    <h3>Where do you need help?</h3>
+
+    <button onclick="showGuide('hospital')">Hospital</button>
+
+    <button onclick="showGuide('airport')">Airport</button>
+
+    <button onclick="showGuide('transport')">Public Transportation</button>
+
+    <button onclick="showGuide('government')">Government Office</button>
+
+    <div id="message">
+
+      Welcome! Choose a place to see a simple demonstration.
+
+    </div>
+
+  </main>
+
+  <script>
+
+    function showGuide(place) {
+
+      const guides = {
+
+        hospital: "Hospital demonstration: Step 1 — Find the Registration or Check-in desk. Step 2 — Ask how to register. Step 3 — Keep your documents ready. Procedures vary by location.",
+
+        airport: "Airport demonstration: Look for the Check-in or Departures signs. Follow the instructions on your airline ticket.",
+
+        transport: "Transportation demonstration: Find your destination, check the route and ticket information before boarding.",
+
+        government: "Government office demonstration: Find the correct service counter. Ask which documents are required before joining a queue."
+
+      };
+
+      document.getElementById("message").textContent = guides[place];
+
+    }
+
+  </script>
+
+</body>
+
+</html>
