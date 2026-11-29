@@ -40,9 +40,10 @@ const translations = {
 
     government: "સરકારી કચેરી",
 
-    welcome: "સ્વાગત છે! માર્ગદર્શન માટે ઉપરનું સ્થળ પસંદ કરો."
-  },
+    welcome: "સ્વાગત છે! માર્ગદર્શન માટે ઉપરનું સ્થળ પસંદ 
 back: "← સ્થળોની યાદીમાં પાછા જાઓ"
+કરો."
+  },
   hi: {
 
     subtitle: "वैश्विक जीवन मार्गदर्शक",
@@ -62,13 +63,10 @@ back: "← સ્થળોની યાદીમાં પાછા જાઓ"
     transport: "सार्वजनिक परिवहन",
 
     government: "सरकारी कार्यालय",
-
     welcome: "स्वागत है! मार्गदर्शन के लिए ऊपर कोई स्थान चुनें।"
-
-  },
 back: "← स्थानों पर वापस जाएँ"
-  es: {
-
+  },
+  es: 
     subtitle: "NAVEGADOR GLOBAL DE LA VIDA",
 
     tagline: "Comprende en cualquier lugar. Oriéntate en todas partes.",
@@ -88,13 +86,10 @@ back: "← स्थानों पर वापस जाएँ"
     government: "Oficina gubernamental",
 
     welcome: "¡Bienvenido! Elige un lugar de arriba para recibir orientación paso a paso."
-
-  },
 back: "← Volver a los lugares"
-  fr: {
-
+  },
+fr: {
     subtitle: "NAVIGATEUR MONDIAL DE LA VIE",
-
     tagline: "Comprenez partout. Trouvez votre chemin partout.",
 
     description: "Des conseils simples, étape par étape, pour les lieux, les panneaux, les documents et les services publics.",
@@ -136,13 +131,10 @@ back: "← Retour aux lieux"
     government: "مكتب حكومي",
 
     welcome: "مرحبًا! اختر مكانًا أعلاه للحصول على إرشادات خطوة بخطوة."
-
-  }
 back: "← العودة إلى الأماكن"
-};
-
+  }, 
+  };
 const guides = {
-
   en: {
 
     hospital: [
