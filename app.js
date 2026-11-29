@@ -21,9 +21,8 @@ const translations = {
     transport: "Public Transport",
 
     government: "Government Office",
-
-    welcome: "Welcome! Choose a place above to receive step-by-step guidance."
-
+    welcome: "Welcome! Choose a place above to receive step-by-step guidance.",
+    back: "← Back to places"
   },
 
   gu: {
