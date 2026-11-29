@@ -500,7 +500,15 @@ const guides = {
       "5. إذا كنت بحاجة إلى مساعدة طبية عاجلة، فأخبر الموظفين فورًا."
 
     ],
+const backButton = document.createElement("button");
 
+backButton.type = "button";
+
+backButton.textContent = translations[currentLanguage].back;
+
+backButton.addEventListener("click", updateScreenLanguage);
+
+message.appendChild(backButton);
     airport: [
 
       "دليل المطار",
