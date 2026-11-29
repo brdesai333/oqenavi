@@ -1,11 +1,6 @@
-
-
 const translations = {
-
   en: {
-
     subtitle: "GLOBAL LIFE NAVIGATOR",
-
     tagline: "Understand anywhere. Navigate everywhere.",
 
     description: "Simple step-by-step guidance for places, signs, documents and public services.",
@@ -583,12 +578,24 @@ function showGuide(place) {
   if (!message || !guide) return;
 
   message.replaceChildren();
+const heading = document.createElement("h3");
 
-  const heading = document.createElement("h3");
+const placeIcons = {
 
-  heading.textContent = guide[0];
+  hospital: "🏥",
 
-  message.appendChild(heading);
+  airport: "✈️",
+
+  transport: "🚌",
+
+  government: "🏛️"
+
+};
+
+heading.textContent = placeIcons[place] + " " + guide[0];
+
+message.appendChild(heading);
+  
 
   guide.slice(1).forEach((step) => {
 
@@ -649,14 +656,24 @@ function updateScreenLanguage() {
   document.getElementById("language-label").textContent = language.languageLabel;
 
   document.getElementById("help-heading").textContent = language.helpHeading;
+document.getElementById("hospital-button").textContent =
 
-  document.getElementById("hospital-button").textContent = language.hospital;
+  "🏥 " + language.hospital;
 
-  document.getElementById("airport-button").textContent = language.airport;
+document.getElementById("airport-button").textContent =
 
-  document.getElementById("transport-button").textContent = language.transport;
+  "✈️ " + language.airport;
 
-  document.getElementById("government-button").textContent = language.government;
+document.getElementById("transport-button").textContent =
+
+  "🚌 " + language.transport;
+
+document.getElementById("government-button").textContent =
+
+  "🏛️ " + language.government;
+
+
+  
 
   const message = document.getElementById("message");
 
