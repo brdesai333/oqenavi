@@ -589,6 +589,7 @@ const placeIcons = {
 
 const stepIcons = ["➡️", "🪪", "📄", "ℹ️", "⚠️"];
 
+
 function showGuide(place) {
 
   const message = document.getElementById("message");
@@ -596,6 +597,12 @@ function showGuide(place) {
   const guide = guides[currentLanguage]?.[place];
 
   if (!message || !guide) return;
+
+  if ("speechSynthesis" in window) {
+
+    window.speechSynthesis.cancel();
+
+  }
 
   message.replaceChildren();
 
@@ -621,6 +628,120 @@ function showGuide(place) {
 
   });
 
+  const voiceLanguages = {
+
+    en: "en-US",
+
+    gu: "gu-IN",
+
+    hi: "hi-IN",
+
+    es: "es-ES",
+
+    fr: "fr-FR",
+
+    ar: "ar-SA"
+
+  };
+
+  const buttonLabels = {
+
+    en: { listen: "🔊 Listen to Guide", stop: "⏹ Stop" },
+
+    gu: { listen: "🔊 માર્ગદર્શન સાંભળો", stop: "⏹ બંધ કરો" },
+
+    hi: { listen: "🔊 मार्गदर्शन सुनें", stop: "⏹ रोकें" },
+
+    es: { listen: "🔊 Escuchar guía", stop: "⏹ Detener" },
+
+    fr: { listen: "🔊 Écouter le guide", stop: "⏹ Arrêter" },
+
+    ar: { listen: "🔊 استمع إلى الدليل", stop: "⏹ إيقاف" }
+
+  };
+
+  const labels = buttonLabels[currentLanguage] || buttonLabels.en;
+
+  const listenButton = document.createElement("button");
+
+  listenButton.type = "button";
+
+  listenButton.textContent = labels.listen;
+
+  listenButton.style.margin = "12px 5px";
+
+  listenButton.style.padding = "12px 16px";
+
+  listenButton.style.backgroundColor = "#167d45";
+
+  listenButton.style.color = "#ffffff";
+
+  listenButton.style.border = "none";
+
+  listenButton.style.borderRadius = "8px";
+
+  listenButton.style.fontSize = "16px";
+
+  listenButton.addEventListener("click", () => {
+
+    if (!("speechSynthesis" in window)) {
+
+      alert("Speech is not supported on this browser.");
+
+      return;
+
+    }
+
+    window.speechSynthesis.cancel();
+
+    const speech = new SpeechSynthesisUtterance(
+
+      guide.join(". ")
+
+    );
+
+    speech.lang = voiceLanguages[currentLanguage] || "en-US";
+
+    speech.rate = 0.85;
+
+    window.speechSynthesis.speak(speech);
+
+  });
+
+  message.appendChild(listenButton);
+
+  const stopButton = document.createElement("button");
+
+  stopButton.type = "button";
+
+  stopButton.textContent = labels.stop;
+
+  stopButton.style.margin = "12px 5px";
+
+  stopButton.style.padding = "12px 16px";
+
+  stopButton.style.backgroundColor = "#a83232";
+
+  stopButton.style.color = "#ffffff";
+
+  stopButton.style.border = "none";
+
+  stopButton.style.borderRadius = "8px";
+
+  stopButton.style.fontSize = "16px";
+
+  stopButton.addEventListener("click", () => {
+
+    if ("speechSynthesis" in window) {
+
+      window.speechSynthesis.cancel();
+
+    }
+
+  });
+
+  message.appendChild(stopButton);
+
   const backButton = document.createElement("button");
 
   backButton.type = "button";
@@ -643,93 +764,21 @@ function showGuide(place) {
 
   backButton.style.fontSize = "16px";
 
-  backButton.addEventListener("click", updateScreenLanguage);
+  backButton.addEventListener("click", () => {
 
-  message.appendChild(backButton);
+    if ("speechSynthesis" in window) {
 
-}
+      window.speechSynthesis.cancel();
 
-function updateScreenLanguage() {
-
-  const language = translations[currentLanguage];
-
-  if (!language) return;
-
-  document.documentElement.lang = currentLanguage;
-
-  document.documentElement.dir =
-
-    currentLanguage === "ar" ? "rtl" : "ltr";
-
-  document.getElementById("app-subtitle").textContent = language.subtitle;
-
-  document.getElementById("app-tagline").textContent = language.tagline;
-
-  document.getElementById("app-description").textContent = language.description;
-
-  document.getElementById("language-label").textContent = language.languageLabel;
-
-  document.getElementById("help-heading").textContent = language.helpHeading;
-
-  document.getElementById("hospital-button").textContent =
-
-    `${placeIcons.hospital} ${language.hospital}`;
-
-  document.getElementById("airport-button").textContent =
-
-    `${placeIcons.airport} ${language.airport}`;
-
-  document.getElementById("transport-button").textContent =
-
-    `${placeIcons.transport} ${language.transport}`;
-
-  document.getElementById("government-button").textContent =
-
-    `${placeIcons.government} ${language.government}`;
-
-  document.getElementById("message").textContent = language.welcome;
-
-}
-
-document.addEventListener("DOMContentLoaded", () => {
-
-  const languageSelector = document.getElementById("language");
-
-  languageSelector.addEventListener("change", (event) => {
-
-    currentLanguage = event.target.value;
+    }
 
     updateScreenLanguage();
 
   });
 
-  document.getElementById("hospital-button").addEventListener("click", () => {
+  message.appendChild(backButton);
 
-    showGuide("hospital");
-
-  });
-
-  document.getElementById("airport-button").addEventListener("click", () => {
-
-    showGuide("airport");
-
-  });
-
-  document.getElementById("transport-button").addEventListener("click", () => {
-
-    showGuide("transport");
-
-  });
-
-  document.getElementById("government-button").addEventListener("click", () => {
-
-    showGuide("government");
-
-  });
-
-  updateScreenLanguage();
-
-});
+}
 
 
   
