@@ -766,15 +766,25 @@ function showGuide(place) {
 
   backButton.addEventListener("click", () => {
 
-    if ("speechSynthesis" in window) {
+  if ("speechSynthesis" in window) {
 
-      window.speechSynthesis.cancel();
+    window.speechSynthesis.cancel();
 
-    }
+  }
 
-    updateScreenLanguage();
+  message.replaceChildren();
 
-  });
+  const welcomeMessage = document.createElement("p");
+
+  welcomeMessage.textContent =
+
+    translations[currentLanguage].welcome;
+
+  message.appendChild(welcomeMessage);
+
+  updateScreenLanguage();
+
+});
 
   message.appendChild(backButton);
 
