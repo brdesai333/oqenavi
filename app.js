@@ -602,9 +602,27 @@ function showGuide(place) {
 
   const backButton = document.createElement("button");
 
-  backButton.type = "button";
+backButton.type = "button";
 
-  backButton.textContent = translations[currentLanguage].back;
+backButton.textContent = translations[currentLanguage].back;
+
+backButton.style.display = "block";
+
+backButton.style.margin = "20px auto";
+
+backButton.style.padding = "12px 20px";
+
+backButton.style.backgroundColor = "#14244a";
+
+backButton.style.color = "#ffffff";
+
+backButton.style.border = "none";
+
+backButton.style.borderRadius = "8px";
+
+backButton.style.fontSize = "16px";
+
+backButton.style.cursor = "pointer";
 
   backButton.addEventListener("click", updateScreenLanguage);
 
