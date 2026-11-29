@@ -83,6 +83,75 @@ const guides = {
       "5. Ask for a receipt or reference number if provided."
     ]
   },
+  
+
+  fr: {
+
+    hospital: [
+
+      "Guide d'inscription à l'hôpital",
+
+      "1. Entrez dans l'hôpital et cherchez le service d'inscription ou d'accueil des patients.",
+
+      "2. Indiquez au personnel que vous devez vous inscrire.",
+
+      "3. Présentez votre pièce d'identité et les documents demandés.",
+
+      "4. Demandez où vous devez attendre.",
+
+      "5. Si vous avez besoin de soins médicaux urgents, informez immédiatement le personnel."
+
+    ],
+
+    airport: [
+
+      "Guide de l'aéroport",
+
+      "1. Vérifiez le numéro et l'heure de départ de votre vol.",
+
+      "2. Trouvez le comptoir d'enregistrement de votre compagnie aérienne.",
+
+      "3. Présentez votre passeport et vos documents de voyage lorsqu'on vous les demande.",
+
+      "4. Suivez les panneaux indiquant le contrôle de sécurité.",
+
+      "5. Consultez les écrans pour trouver votre porte d'embarquement."
+
+    ],
+
+    transport: [
+
+      "Guide des transports publics",
+
+      "1. Trouvez le bon arrêt de bus, de train ou de métro.",
+
+      "2. Vérifiez l'itinéraire et la destination.",
+
+      "3. Achetez ou validez votre billet si nécessaire.",
+
+      "4. Si vous ne savez pas quel véhicule prendre, demandez au personnel.",
+
+      "5. Surveillez votre arrêt et descendez prudemment."
+
+    ],
+
+    government: [
+
+      "Guide des services administratifs",
+
+      "1. Vérifiez le service ou le département dont vous avez besoin.",
+
+      "2. Cherchez le bureau d'information ou l'accueil.",
+
+      "3. Demandez quel formulaire ou quelle procédure suivre.",
+
+      "4. Préparez vos documents.",
+
+      "5. Si vous recevez un reçu ou un numéro de référence, conservez-le."
+
+    ]
+
+  }
   gu: {
     hospital: [
       "હોસ્પિટલ નોંધણી માર્ગદર્શિકા",
