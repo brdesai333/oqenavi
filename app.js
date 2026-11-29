@@ -1,3 +1,4 @@
+
 const translations = {
   en: {
     subtitle: "GLOBAL LIFE NAVIGATOR",
