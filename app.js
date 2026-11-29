@@ -572,6 +572,7 @@ const guides = {
 
 };
 
+
 let currentLanguage = "en";
 
 const placeIcons = {
@@ -608,7 +609,7 @@ function showGuide(place) {
 
     const paragraph = document.createElement("p");
 
-    paragraph.textContent = `${stepIcons[index]} ${index + 1}. ${step}`;
+    paragraph.textContent = `${stepIcons[index]} ${step}`;
 
     paragraph.style.fontSize = "16px";
 
@@ -642,8 +643,6 @@ function showGuide(place) {
 
   backButton.style.fontSize = "16px";
 
-  backButton.style.cursor = "pointer";
-
   backButton.addEventListener("click", updateScreenLanguage);
 
   message.appendChild(backButton);
@@ -658,7 +657,9 @@ function updateScreenLanguage() {
 
   document.documentElement.lang = currentLanguage;
 
-  document.documentElement.dir = currentLanguage === "ar" ? "rtl" : "ltr";
+  document.documentElement.dir =
+
+    currentLanguage === "ar" ? "rtl" : "ltr";
 
   document.getElementById("app-subtitle").textContent = language.subtitle;
 
@@ -686,13 +687,7 @@ function updateScreenLanguage() {
 
     `${placeIcons.government} ${language.government}`;
 
-  const message = document.getElementById("message");
-
-  if (message) {
-
-    message.textContent = language.welcome;
-
-  }
+  document.getElementById("message").textContent = language.welcome;
 
 }
 
@@ -700,37 +695,33 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const languageSelector = document.getElementById("language");
 
-  if (languageSelector) {
+  languageSelector.addEventListener("change", (event) => {
 
-    languageSelector.addEventListener("change", (event) => {
+    currentLanguage = event.target.value;
 
-      currentLanguage = event.target.value;
+    updateScreenLanguage();
 
-      updateScreenLanguage();
+  });
 
-    });
-
-  }
-
-  document.getElementById("hospital-button")?.addEventListener("click", () => {
+  document.getElementById("hospital-button").addEventListener("click", () => {
 
     showGuide("hospital");
 
   });
 
-  document.getElementById("airport-button")?.addEventListener("click", () => {
+  document.getElementById("airport-button").addEventListener("click", () => {
 
     showGuide("airport");
 
   });
 
-  document.getElementById("transport-button")?.addEventListener("click", () => {
+  document.getElementById("transport-button").addEventListener("click", () => {
 
     showGuide("transport");
 
   });
 
-  document.getElementById("government-button")?.addEventListener("click", () => {
+  document.getElementById("government-button").addEventListener("click", () => {
 
     showGuide("government");
 
@@ -739,3 +730,10 @@ document.addEventListener("DOMContentLoaded", () => {
   updateScreenLanguage();
 
 });
+
+
+  
+
+  
+
+  
