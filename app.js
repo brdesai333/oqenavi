@@ -1,6 +1,11 @@
+
+
 const translations = {
+
   en: {
+
     subtitle: "GLOBAL LIFE NAVIGATOR",
+
     tagline: "Understand anywhere. Navigate everywhere.",
 
     description: "Simple step-by-step guidance for places, signs, documents and public services.",
@@ -16,8 +21,11 @@ const translations = {
     transport: "Public Transport",
 
     government: "Government Office",
+
     welcome: "Welcome! Choose a place above to receive step-by-step guidance.",
+
     back: "← Back to places"
+
   },
 
   gu: {
@@ -40,10 +48,12 @@ const translations = {
 
     government: "સરકારી કચેરી",
 
-    welcome: "સ્વાગત છે! માર્ગદર્શન માટે ઉપરનું સ્થળ પસંદ 
-back: "← સ્થળોની યાદીમાં પાછા જાઓ"
-કરો."
+    welcome: "સ્વાગત છે! માર્ગદર્શન માટે ઉપરનું સ્થળ પસંદ કરો.",
+
+    back: "← સ્થળોની યાદીમાં પાછા જાઓ"
+
   },
+
   hi: {
 
     subtitle: "वैश्विक जीवन मार्गदर्शक",
@@ -63,10 +73,15 @@ back: "← સ્થળોની યાદીમાં પાછા જાઓ"
     transport: "सार्वजनिक परिवहन",
 
     government: "सरकारी कार्यालय",
-    welcome: "स्वागत है! मार्गदर्शन के लिए ऊपर कोई स्थान चुनें।"
-back: "← स्थानों पर वापस जाएँ"
+
+    welcome: "स्वागत है! मार्गदर्शन के लिए ऊपर कोई स्थान चुनें।",
+
+    back: "← स्थानों पर वापस जाएँ"
+
   },
-  es: 
+
+  es: {
+
     subtitle: "NAVEGADOR GLOBAL DE LA VIDA",
 
     tagline: "Comprende en cualquier lugar. Oriéntate en todas partes.",
@@ -85,11 +100,16 @@ back: "← स्थानों पर वापस जाएँ"
 
     government: "Oficina gubernamental",
 
-    welcome: "¡Bienvenido! Elige un lugar de arriba para recibir orientación paso a paso."
-back: "← Volver a los lugares"
+    welcome: "¡Bienvenido! Elige un lugar de arriba para recibir orientación paso a paso.",
+
+    back: "← Volver a los lugares"
+
   },
-fr: {
+
+  fr: {
+
     subtitle: "NAVIGATEUR MONDIAL DE LA VIE",
+
     tagline: "Comprenez partout. Trouvez votre chemin partout.",
 
     description: "Des conseils simples, étape par étape, pour les lieux, les panneaux, les documents et les services publics.",
@@ -106,10 +126,12 @@ fr: {
 
     government: "Bureau administratif",
 
-    welcome: "Bienvenue ! Choisissez un lieu ci-dessus pour recevoir des conseils étape par étape."
+    welcome: "Bienvenue ! Choisissez un lieu ci-dessus pour recevoir des conseils étape par étape.",
+
+    back: "← Retour aux lieux"
 
   },
-back: "← Retour aux lieux"
+
   ar: {
 
     subtitle: "دليل الحياة العالمي",
@@ -130,11 +152,16 @@ back: "← Retour aux lieux"
 
     government: "مكتب حكومي",
 
-    welcome: "مرحبًا! اختر مكانًا أعلاه للحصول على إرشادات خطوة بخطوة."
-back: "← العودة إلى الأماكن"
-  }, 
-  };
+    welcome: "مرحبًا! اختر مكانًا أعلاه للحصول على إرشادات خطوة بخطوة.",
+
+    back: "← العودة إلى الأماكن"
+
+  }
+
+};
+
 const guides = {
+
   en: {
 
     hospital: [
@@ -492,15 +519,7 @@ const guides = {
       "5. إذا كنت بحاجة إلى مساعدة طبية عاجلة، فأخبر الموظفين فورًا."
 
     ],
-const backButton = document.createElement("button");
 
-backButton.type = "button";
-
-backButton.textContent = translations[currentLanguage].back;
-
-backButton.addEventListener("click", updateScreenLanguage);
-
-message.appendChild(backButton);
     airport: [
 
       "دليل المطار",
@@ -581,6 +600,16 @@ function showGuide(place) {
 
   });
 
+  const backButton = document.createElement("button");
+
+  backButton.type = "button";
+
+  backButton.textContent = translations[currentLanguage].back;
+
+  backButton.addEventListener("click", updateScreenLanguage);
+
+  message.appendChild(backButton);
+
 }
 
 function updateScreenLanguage() {
@@ -613,7 +642,11 @@ function updateScreenLanguage() {
 
   const message = document.getElementById("message");
 
-  message.textContent = language.welcome;
+  if (message) {
+
+    message.textContent = language.welcome;
+
+  }
 
 }
 
@@ -631,13 +664,29 @@ document.addEventListener("DOMContentLoaded", () => {
 
   });
 
-  document.getElementById("hospital-button").addEventListener("click", () => showGuide("hospital"));
+  document.getElementById("hospital-button")?.addEventListener("click", () => {
 
-  document.getElementById("airport-button").addEventListener("click", () => showGuide("airport"));
+    showGuide("hospital");
 
-  document.getElementById("transport-button").addEventListener("click", () => showGuide("transport"));
+  });
 
-  document.getElementById("government-button").addEventListener("click", () => showGuide("government"));
+  document.getElementById("airport-button")?.addEventListener("click", () => {
+
+    showGuide("airport");
+
+  });
+
+  document.getElementById("transport-button")?.addEventListener("click", () => {
+
+    showGuide("transport");
+
+  });
+
+  document.getElementById("government-button")?.addEventListener("click", () => {
+
+    showGuide("government");
+
+  });
 
   updateScreenLanguage();
 
