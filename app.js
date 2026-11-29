@@ -14,19 +14,15 @@ const translations = {
 
     helpHeading: "Where do you need help?",
 
-    hospital: "Hospital",
+    hospital: "🏥 Hospital",
 
-    airport: "Airport",
+    airport: "✈️ Airport",
 
-    transport: "Public Transportation",
+    transport: "🚌 Public Transportation",
 
-    government: "Government Office",
+    government: "🏛️ Government Office",
 
     welcome: "Welcome! Choose a place to see simple guidance.",
-
-    listen: "🔊 Listen to Guide",
-
-    stop: "⏹ Stop",
 
     back: "← Back",
 
@@ -46,19 +42,15 @@ const translations = {
 
     helpHeading: "તમને ક્યાં મદદ જોઈએ છે?",
 
-    hospital: "હોસ્પિટલ",
+    hospital: "🏥 હોસ્પિટલ",
 
-    airport: "એરપોર્ટ",
+    airport: "✈️ એરપોર્ટ",
 
-    transport: "જાહેર પરિવહન",
+    transport: "🚌 જાહેર પરિવહન",
 
-    government: "સરકારી કચેરી",
+    government: "🏛️ સરકારી કચેરી",
 
     welcome: "આપનું સ્વાગત છે! સરળ માર્ગદર્શન મેળવવા માટે કોઈ જગ્યા પસંદ કરો.",
-
-    listen: "🔊 માર્ગદર્શન સાંભળો",
-
-    stop: "⏹ બંધ કરો",
 
     back: "← પાછા જાઓ",
 
@@ -78,19 +70,15 @@ const translations = {
 
     helpHeading: "आपको कहाँ सहायता चाहिए?",
 
-    hospital: "अस्पताल",
+    hospital: "🏥 अस्पताल",
 
-    airport: "हवाई अड्डा",
+    airport: "✈️ हवाई अड्डा",
 
-    transport: "सार्वजनिक परिवहन",
+    transport: "🚌 सार्वजनिक परिवहन",
 
-    government: "सरकारी कार्यालय",
+    government: "🏛️ सरकारी कार्यालय",
 
     welcome: "आपका स्वागत है! सरल मार्गदर्शन पाने के लिए कोई स्थान चुनें।",
-
-    listen: "🔊 मार्गदर्शन सुनें",
-
-    stop: "⏹ रोकें",
 
     back: "← वापस जाएँ",
 
@@ -110,19 +98,15 @@ const translations = {
 
     helpHeading: "¿Dónde necesitas ayuda?",
 
-    hospital: "Hospital",
+    hospital: "🏥 Hospital",
 
-    airport: "Aeropuerto",
+    airport: "✈️ Aeropuerto",
 
-    transport: "Transporte público",
+    transport: "🚌 Transporte público",
 
-    government: "Oficina gubernamental",
+    government: "🏛️ Oficina gubernamental",
 
     welcome: "¡Bienvenido! Elige un lugar para ver una guía sencilla.",
-
-    listen: "🔊 Escuchar guía",
-
-    stop: "⏹ Detener",
 
     back: "← Volver",
 
@@ -142,19 +126,15 @@ const translations = {
 
     helpHeading: "Où avez-vous besoin d'aide ?",
 
-    hospital: "Hôpital",
+    hospital: "🏥 Hôpital",
 
-    airport: "Aéroport",
+    airport: "✈️ Aéroport",
 
-    transport: "Transports publics",
+    transport: "🚌 Transports publics",
 
-    government: "Bureau gouvernemental",
+    government: "🏛️ Bureau gouvernemental",
 
     welcome: "Bienvenue ! Choisissez un lieu pour consulter un guide simple.",
-
-    listen: "🔊 Écouter le guide",
-
-    stop: "⏹ Arrêter",
 
     back: "← Retour",
 
@@ -174,19 +154,15 @@ const translations = {
 
     helpHeading: "أين تحتاج إلى المساعدة؟",
 
-    hospital: "المستشفى",
+    hospital: "🏥 المستشفى",
 
-    airport: "المطار",
+    airport: "✈️ المطار",
 
-    transport: "المواصلات العامة",
+    transport: "🚌 المواصلات العامة",
 
-    government: "مكتب حكومي",
+    government: "🏛️ مكتب حكومي",
 
     welcome: "مرحباً! اختر مكاناً لعرض إرشادات بسيطة.",
-
-    listen: "🔊 استمع إلى الإرشادات",
-
-    stop: "⏹ إيقاف",
 
     back: "← رجوع",
 
@@ -262,7 +238,7 @@ const guides = {
 
     government: {
 
-      title: "🏢 Government Office Guide",
+      title: "🏛️ Government Office Guide",
 
       steps: [
 
@@ -346,7 +322,7 @@ const guides = {
 
     government: {
 
-      title: "🏢 સરકારી કચેરી માર્ગદર્શિકા",
+      title: "🏛️ સરકારી કચેરી માર્ગદર્શિકા",
 
       steps: [
 
@@ -374,7 +350,7 @@ const guides = {
 
       steps: [
 
-        "अस्पताल में प्रवेश करें और पंजीकरण या मरीज चेक-इन विभाग खोजें।",
+        "अस्पताल में प्रवेश करें और पंजीकरण विभाग खोजें।",
 
         "कर्मचारियों को बताएँ कि आपको पंजीकरण कराना है।",
 
@@ -430,7 +406,7 @@ const guides = {
 
     government: {
 
-      title: "🏢 सरकारी कार्यालय मार्गदर्शिका",
+      title: "🏛️ सरकारी कार्यालय मार्गदर्शिका",
 
       steps: [
 
@@ -514,7 +490,7 @@ const guides = {
 
     government: {
 
-      title: "🏢 Guía de la oficina gubernamental",
+      title: "🏛️ Guía de la oficina gubernamental",
 
       steps: [
 
@@ -598,7 +574,7 @@ const guides = {
 
     government: {
 
-      title: "🏢 Guide du bureau gouvernemental",
+      title: "🏛️ Guide du bureau gouvernemental",
 
       steps: [
 
@@ -682,7 +658,7 @@ const guides = {
 
     government: {
 
-      title: "🏢 دليل المكتب الحكومي",
+      title: "🏛️ دليل المكتب الحكومي",
 
       steps: [
 
@@ -708,22 +684,6 @@ let currentLanguage = "en";
 
 let currentPlace = null;
 
-const languageVoices = {
-
-  en: "en-US",
-
-  gu: "gu-IN",
-
-  hi: "hi-IN",
-
-  es: "es-ES",
-
-  fr: "fr-FR",
-
-  ar: "ar-SA"
-
-};
-
 function getText(id) {
 
   return document.getElementById(id);
@@ -734,7 +694,7 @@ function updateScreenLanguage() {
 
   const t = translations[currentLanguage] || translations.en;
 
-  const textElements = {
+  const elements = {
 
     "app-subtitle": t.subtitle,
 
@@ -756,25 +716,17 @@ function updateScreenLanguage() {
 
   };
 
-  Object.keys(textElements).forEach(function(id) {
+  Object.keys(elements).forEach(function(id) {
 
     const element = getText(id);
 
     if (element) {
 
-      element.textContent = textElements[id];
+      element.textContent = elements[id];
 
     }
 
   });
-
-  const languageSelect = getText("language");
-
-  if (languageSelect) {
-
-    languageSelect.value = currentLanguage;
-
-  }
 
   document.documentElement.lang = currentLanguage;
 
@@ -796,8 +748,6 @@ function updateScreenLanguage() {
 
 function showWelcome() {
 
-  stopSpeaking();
-
   currentPlace = null;
 
   const message = getText("message");
@@ -817,8 +767,6 @@ function showWelcome() {
 }
 
 function showGuide(place) {
-
-  stopSpeaking();
 
   const languageGuides = guides[currentLanguage] || guides.en;
 
@@ -862,30 +810,6 @@ function showGuide(place) {
 
   message.appendChild(emergency);
 
-  const listenButton = document.createElement("button");
-
-  listenButton.type = "button";
-
-  listenButton.textContent = t.listen;
-
-  listenButton.addEventListener("click", function() {
-
-    speakGuide(guide);
-
-  });
-
-  message.appendChild(listenButton);
-
-  const stopButton = document.createElement("button");
-
-  stopButton.type = "button";
-
-  stopButton.textContent = t.stop;
-
-  stopButton.addEventListener("click", stopSpeaking);
-
-  message.appendChild(stopButton);
-
   const backButton = document.createElement("button");
 
   backButton.type = "button";
@@ -895,60 +819,6 @@ function showGuide(place) {
   backButton.addEventListener("click", showWelcome);
 
   message.appendChild(backButton);
-
-}
-
-function speakGuide(guide) {
-
-  stopSpeaking();
-
-  if (!("speechSynthesis" in window)) {
-
-    alert("Speech is not supported by this browser.");
-
-    return;
-
-  }
-
-  const text = guide.title + ". " + guide.steps.join(". ");
-
-  const speech = new SpeechSynthesisUtterance(text);
-
-  speech.lang = languageVoices[currentLanguage] || "en-US";
-
-  speech.rate = 0.85;
-
-  speech.pitch = 1;
-
-  const voices = window.speechSynthesis.getVoices();
-
-  const matchingVoice = voices.find(function(voice) {
-
-    return voice.lang.toLowerCase().startsWith(
-
-      speech.lang.toLowerCase().split("-")[0]
-
-    );
-
-  });
-
-  if (matchingVoice) {
-
-    speech.voice = matchingVoice;
-
-  }
-
-  window.speechSynthesis.speak(speech);
-
-}
-
-function stopSpeaking() {
-
-  if ("speechSynthesis" in window) {
-
-    window.speechSynthesis.cancel();
-
-  }
 
 }
 
@@ -972,59 +842,11 @@ document.addEventListener("DOMContentLoaded", function() {
 
   if (languageSelect) {
 
+    currentLanguage = languageSelect.value || "en";
+
     languageSelect.addEventListener("change", function() {
 
       changeLanguage(this.value);
-
-    });
-
-    currentLanguage = languageSelect.value || "en";
-
-  }
-
-  const hospitalButton = getText("hospital-button");
-
-  const airportButton = getText("airport-button");
-
-  const transportButton = getText("transport-button");
-
-  const governmentButton = getText("government-button");
-
-  if (hospitalButton) {
-
-    hospitalButton.addEventListener("click", function() {
-
-      showGuide("hospital");
-
-    });
-
-  }
-
-  if (airportButton) {
-
-    airportButton.addEventListener("click", function() {
-
-      showGuide("airport");
-
-    });
-
-  }
-
-  if (transportButton) {
-
-    transportButton.addEventListener("click", function() {
-
-      showGuide("transport");
-
-    });
-
-  }
-
-  if (governmentButton) {
-
-    governmentButton.addEventListener("click", function() {
-
-      showGuide("government");
 
     });
 
@@ -1034,12 +856,10 @@ document.addEventListener("DOMContentLoaded", function() {
 
 });
 
-// Make guide functions available to HTML onclick attributes.
+// Make functions available to HTML onclick buttons.
 
 window.showGuide = showGuide;
 
-window.updateScreenLanguage = updateScreenLanguage;
-
 window.changeLanguage = changeLanguage;
 
-window.stopSpeaking = stopSpeaking;
+window.updateScreenLanguage = updateScreenLanguage;
