@@ -1,12 +1,16 @@
+
+
 const translations = {
+
   en: {
-    subtitle: "Global Life Navigator",
+
+    subtitle: "GLOBAL LIFE NAVIGATOR",
 
     tagline: "Understand anywhere. Navigate everywhere.",
 
-    description: "Simple guidance for everyday places and services.",
+    description: "Simple step-by-step guidance for places, signs, documents and public services.",
 
-    languageLabel: "Choose your language:",
+    languageLabel: "Choose your language",
 
     helpHeading: "Where do you need help?",
 
@@ -14,11 +18,11 @@ const translations = {
 
     airport: "Airport",
 
-    transport: "Public Transportation",
+    transport: "Public Transport",
 
     government: "Government Office",
 
-    welcome: "Welcome! Choose a place to see simple guidance."
+    welcome: "Welcome! Choose a place above to receive step-by-step guidance."
 
   },
 
@@ -26,13 +30,13 @@ const translations = {
 
     subtitle: "વૈશ્વિક જીવન માર્ગદર્શક",
 
-    tagline: "ક્યાંય પણ સમજો. દરેક જગ્યાએ માર્ગ શોધો.",
+    tagline: "ક્યાંય સમજો. દરેક જગ્યાએ માર્ગદર્શન મેળવો.",
 
-    description: "રોજિંદા સ્થળો અને સેવાઓ માટે સરળ માર્ગદર્શન.",
+    description: "સ્થળો, ચિહ્નો, દસ્તાવેજો અને જાહેર સેવાઓ માટે સરળ પગલું-દર-પગલું માર્ગદર્શન.",
 
-    languageLabel: "તમારી ભાષા પસંદ કરો:",
+    languageLabel: "તમારી ભાષા પસંદ કરો",
 
-    helpHeading: "તમને ક્યાં મદદ જોઈએ છે?",
+    helpHeading: "તમને ક્યાં મદદની જરૂર છે?",
 
     hospital: "હોસ્પિટલ",
 
@@ -42,7 +46,7 @@ const translations = {
 
     government: "સરકારી કચેરી",
 
-    welcome: "સ્વાગત છે! સરળ માર્ગદર્શન માટે કોઈ સ્થળ પસંદ કરો."
+    welcome: "સ્વાગત છે! પગલું-દર-પગલું માર્ગદર્શન માટે ઉપરનું સ્થળ પસંદ કરો."
 
   },
 
@@ -50,11 +54,11 @@ const translations = {
 
     subtitle: "वैश्विक जीवन मार्गदर्शक",
 
-    tagline: "कहीं भी समझें। हर जगह रास्ता खोजें।",
+    tagline: "कहीं भी समझें। हर जगह मार्गदर्शन पाएँ।",
 
-    description: "रोज़मर्रा की जगहों और सेवाओं के लिए आसान मार्गदर्शन।",
+    description: "स्थानों, संकेतों, दस्तावेज़ों और सार्वजनिक सेवाओं के लिए सरल चरण-दर-चरण मार्गदर्शन।",
 
-    languageLabel: "अपनी भाषा चुनें:",
+    languageLabel: "अपनी भाषा चुनें",
 
     helpHeading: "आपको कहाँ मदद चाहिए?",
 
@@ -66,7 +70,31 @@ const translations = {
 
     government: "सरकारी कार्यालय",
 
-    welcome: "स्वागत है! मार्गदर्शन के लिए कोई जगह चुनें।"
+    welcome: "स्वागत है! चरण-दर-चरण मार्गदर्शन के लिए ऊपर कोई स्थान चुनें।"
+
+  },
+
+  es: {
+
+    subtitle: "NAVEGADOR GLOBAL DE LA VIDA",
+
+    tagline: "Comprende en cualquier lugar. Oriéntate en todas partes.",
+
+    description: "Guía sencilla paso a paso para lugares, señales, documentos y servicios públicos.",
+
+    languageLabel: "Elige tu idioma",
+
+    helpHeading: "¿Dónde necesitas ayuda?",
+
+    hospital: "Hospital",
+
+    airport: "Aeropuerto",
+
+    transport: "Transporte público",
+
+    government: "Oficina gubernamental",
+
+    welcome: "¡Bienvenido! Elige un lugar de arriba para recibir orientación paso a paso."
 
   }
 
@@ -76,37 +104,273 @@ const guides = {
 
   en: {
 
-    hospital: "Hospital guide\n\nStep 1: Find the Registration or Check-in desk.\nStep 2: Ask how to register.\nStep 3: Keep your documents ready.\n\nProcedures may vary by location.",
+    hospital: [
 
-    airport: "Airport guide\n\nStep 1: Find the Check-in sign.\nStep 2: Check your airline and flight number.\nStep 3: Follow airport signs to your next step.",
+      "Hospital Registration Guide",
 
-    transport: "Public transportation guide\n\nStep 1: Find your destination.\nStep 2: Check the route and ticket information.\nStep 3: Confirm your stop before boarding.",
+      "1. Enter the hospital and look for Registration or Patient Check-in.",
 
-    government: "Government office guide\n\nStep 1: Find the correct service counter.\nStep 2: Ask which documents are required.\nStep 3: Follow the staff instructions."
+      "2. Tell the staff that you need to register.",
+
+      "3. Show your identification and any requested documents.",
+
+      "4. Ask where you should wait.",
+
+      "5. If you need urgent medical help, tell hospital staff immediately."
+
+    ],
+
+    airport: [
+
+      "Airport Guide",
+
+      "1. Check your flight number and departure time.",
+
+      "2. Find your airline's check-in counter.",
+
+      "3. Show your passport and travel documents when requested.",
+
+      "4. Follow signs to Security.",
+
+      "5. Check the information screens for your gate."
+
+    ],
+
+    transport: [
+
+      "Public Transport Guide",
+
+      "1. Find the correct bus, train or metro stop.",
+
+      "2. Check the route and destination.",
+
+      "3. Buy or validate your ticket as required.",
+
+      "4. Ask staff if you are unsure which vehicle to take.",
+
+      "5. Watch for your stop and exit safely."
+
+    ],
+
+    government: [
+
+      "Government Office Guide",
+
+      "1. Check which service or department you need.",
+
+      "2. Look for the information or reception desk.",
+
+      "3. Ask for the correct form or application process.",
+
+      "4. Keep your documents ready.",
+
+      "5. Ask for a receipt or reference number if provided."
+
+    ]
 
   },
 
   gu: {
 
-    hospital: "હોસ્પિટલ માર્ગદર્શન\n\nપગલું 1: Registration અથવા Check-in ડેસ્ક શોધો.\nપગલું 2: નોંધણી કેવી રીતે કરવી તે પૂછો.\nપગલું 3: તમારા દસ્તાવેજો તૈયાર રાખો.\n\nપ્રક્રિયા સ્થળ પ્રમાણે અલગ હોઈ શકે છે.",
+    hospital: [
 
-    airport: "એરપોર્ટ માર્ગદર્શન\n\nપગલું 1: Check-inનું ચિહ્ન શોધો.\nપગલું 2: તમારી એરલાઇન અને ફ્લાઇટ નંબર તપાસો.\nપગલું 3: આગળ જવા માટે એરપોર્ટનાં ચિહ્નો અનુસરો.",
+      "હોસ્પિટલ નોંધણી માર્ગદર્શિકા",
 
-    transport: "જાહેર પરિવહન માર્ગદર્શન\n\nપગલું 1: તમારું ગંતવ્ય શોધો.\nપગલું 2: માર્ગ અને ટિકિટની માહિતી તપાસો.\nપગલું 3: બેસતા પહેલાં તમારું સ્ટોપ ખાતરી કરો.",
+      "1. હોસ્પિટલમાં પ્રવેશો અને Registration અથવા Patient Check-in શોધો.",
 
-    government: "સરકારી કચેરી માર્ગદર્શન\n\nપગલું 1: યોગ્ય સેવા કાઉન્ટર શોધો.\nપગલું 2: કયા દસ્તાવેજો જરૂરી છે તે પૂછો.\nપગલું 3: કર્મચારીઓની સૂચનાઓ અનુસરો."
+      "2. સ્ટાફને કહો કે તમારે નોંધણી કરાવવી છે.",
+
+      "3. માંગવામાં આવે ત્યારે ઓળખપત્ર અને જરૂરી દસ્તાવેજો બતાવો.",
+
+      "4. ક્યાં રાહ જોવી તે પૂછો.",
+
+      "5. તાત્કાલિક તબીબી મદદની જરૂર હોય તો તરત સ્ટાફને જણાવો."
+
+    ],
+
+    airport: [
+
+      "એરપોર્ટ માર્ગદર્શિકા",
+
+      "1. તમારી ફ્લાઇટ નંબર અને સમય તપાસો.",
+
+      "2. તમારી એરલાઇનનું ચેક-ઇન કાઉન્ટર શોધો.",
+
+      "3. માંગવામાં આવે ત્યારે પાસપોર્ટ અને મુસાફરીના દસ્તાવેજો બતાવો.",
+
+      "4. Security ના ચિહ્નોને અનુસરો.",
+
+      "5. તમારી ગેટની માહિતી સ્ક્રીન પર તપાસો."
+
+    ],
+
+    transport: [
+
+      "જાહેર પરિવહન માર્ગદર્શિકા",
+
+      "1. યોગ્ય બસ, ટ્રેન અથવા મેટ્રો સ્ટોપ શોધો.",
+
+      "2. માર્ગ અને ગંતવ્ય તપાસો.",
+
+      "3. જરૂરી હોય તેમ ટિકિટ ખરીદો અથવા માન્ય કરાવો.",
+
+      "4. કયું વાહન લેવું તે સમજાતું ન હોય તો સ્ટાફને પૂછો.",
+
+      "5. તમારો સ્ટોપ આવે ત્યારે સાવધાનીથી ઉતરો."
+
+    ],
+
+    government: [
+
+      "સરકારી કચેરી માર્ગદર્શિકા",
+
+      "1. તમને કઈ સેવા અથવા વિભાગની જરૂર છે તે તપાસો.",
+
+      "2. માહિતી કાઉન્ટર અથવા રિસેપ્શન શોધો.",
+
+      "3. યોગ્ય ફોર્મ અથવા અરજી પ્રક્રિયા વિશે પૂછો.",
+
+      "4. તમારા દસ્તાવેજો તૈયાર રાખો.",
+
+      "5. રસીદ અથવા સંદર્ભ નંબર મળે તો સાચવી રાખો."
+
+    ]
 
   },
 
   hi: {
 
-    hospital: "अस्पताल मार्गदर्शन\n\nचरण 1: पंजीकरण या चेक-इन डेस्क खोजें।\nचरण 2: पूछें कि पंजीकरण कैसे करना है।\nचरण 3: अपने दस्तावेज़ तैयार रखें।\n\nप्रक्रिया स्थान के अनुसार अलग हो सकती है।",
+    hospital: [
 
-    airport: "हवाई अड्डा मार्गदर्शन\n\nचरण 1: चेक-इन का संकेत खोजें।\nचरण 2: अपनी एयरलाइन और उड़ान संख्या जाँचें।\nचरण 3: आगे जाने के लिए हवाई अड्डे के संकेतों का पालन करें।",
+      "अस्पताल पंजीकरण मार्गदर्शिका",
 
-    transport: "सार्वजनिक परिवहन मार्गदर्शन\n\nचरण 1: अपना गंतव्य खोजें।\nचरण 2: रास्ते और टिकट की जानकारी जाँचें।\nचरण 3: वाहन में चढ़ने से पहले अपना स्टॉप सुनिश्चित करें।",
+      "1. अस्पताल में प्रवेश करें और Registration या Patient Check-in खोजें।",
 
-    government: "सरकारी कार्यालय मार्गदर्शन\n\nचरण 1: सही सेवा काउंटर खोजें।\nचरण 2: पूछें कि कौन से दस्तावेज़ ज़रूरी हैं।\nचरण 3: कर्मचारियों के निर्देशों का पालन करें।"
+      "2. कर्मचारियों को बताएं कि आपको पंजीकरण कराना है।",
+
+      "3. मांगे जाने पर पहचान पत्र और आवश्यक दस्तावेज़ दिखाएं।",
+
+      "4. पूछें कि आपको कहाँ इंतज़ार करना चाहिए।",
+
+      "5. तुरंत चिकित्सा सहायता चाहिए तो अस्पताल के कर्मचारियों को तुरंत बताएं।"
+
+    ],
+
+    airport: [
+
+      "हवाई अड्डा मार्गदर्शिका",
+
+      "1. अपनी उड़ान संख्या और प्रस्थान का समय जांचें।",
+
+      "2. अपनी एयरलाइन का चेक-इन काउंटर खोजें।",
+
+      "3. मांगे जाने पर पासपोर्ट और यात्रा दस्तावेज़ दिखाएं।",
+
+      "4. Security के संकेतों का पालन करें।",
+
+      "5. अपने गेट की जानकारी स्क्रीन पर जांचें।"
+
+    ],
+
+    transport: [
+
+      "सार्वजनिक परिवहन मार्गदर्शिका",
+
+      "1. सही बस, ट्रेन या मेट्रो स्टॉप खोजें।",
+
+      "2. मार्ग और गंतव्य जांचें।",
+
+      "3. आवश्यकतानुसार टिकट खरीदें या मान्य कराएं।",
+
+      "4. वाहन के बारे में संदेह हो तो कर्मचारियों से पूछें।",
+
+      "5. अपने स्टॉप पर ध्यान दें और सुरक्षित उतरें।"
+
+    ],
+
+    government: [
+
+      "सरकारी कार्यालय मार्गदर्शिका",
+
+      "1. जांचें कि आपको किस सेवा या विभाग की आवश्यकता है।",
+
+      "2. सूचना काउंटर या रिसेप्शन खोजें।",
+
+      "3. सही फॉर्म या आवेदन प्रक्रिया के बारे में पूछें।",
+
+      "4. अपने दस्तावेज़ तैयार रखें।",
+
+      "5. यदि रसीद या संदर्भ संख्या मिले तो उसे संभालकर रखें।"
+
+    ]
+
+  },
+
+  es: {
+
+    hospital: [
+
+      "Guía de registro en el hospital",
+
+      "1. Entre al hospital y busque Registro o Admisión de pacientes.",
+
+      "2. Informe al personal que necesita registrarse.",
+
+      "3. Muestre su identificación y los documentos que le soliciten.",
+
+      "4. Pregunte dónde debe esperar.",
+
+      "5. Si necesita atención médica urgente, avise al personal inmediatamente."
+
+    ],
+
+    airport: [
+
+      "Guía del aeropuerto",
+
+      "1. Compruebe el número y la hora de salida de su vuelo.",
+
+      "2. Busque el mostrador de registro de su aerolínea.",
+
+      "3. Muestre su pasaporte y documentos de viaje cuando se los soliciten.",
+
+      "4. Siga las señales hacia Seguridad.",
+
+      "5. Consulte las pantallas para encontrar la puerta de embarque."
+
+    ],
+
+    transport: [
+
+      "Guía de transporte público",
+
+      "1. Encuentre la parada correcta de autobús, tren o metro.",
+
+      "2. Compruebe la ruta y el destino.",
+
+      "3. Compre o valide su billete según sea necesario.",
+
+      "4. Si no sabe qué vehículo tomar, pregunte al personal.",
+
+      "5. Esté atento a su parada y baje con cuidado."
+
+    ],
+
+    government: [
+
+      "Guía de oficinas gubernamentales",
+
+      "1. Compruebe qué servicio o departamento necesita.",
+
+      "2. Busque el mostrador de información o recepción.",
+
+      "3. Pregunte cuál es el formulario o proceso de solicitud correcto.",
+
+      "4. Tenga preparados sus documentos.",
+
+      "5. Si recibe un recibo o número de referencia, guárdelo."
+
+    ]
 
   }
 
@@ -118,55 +382,79 @@ function showGuide(place) {
 
   const message = document.getElementById("message");
 
-  message.textContent =
+  const guide = guides[currentLanguage]?.[place];
 
-    guides[currentLanguage][place] || translations[currentLanguage].welcome;
+  if (!message || !guide) return;
+
+  message.replaceChildren();
+
+  const heading = document.createElement("h3");
+
+  heading.textContent = guide[0];
+
+  message.appendChild(heading);
+
+  guide.slice(1).forEach((step) => {
+
+    const paragraph = document.createElement("p");
+
+    paragraph.textContent = step;
+
+    message.appendChild(paragraph);
+
+  });
 
 }
 
 function updateScreenLanguage() {
 
-  const t = translations[currentLanguage];
+  const language = translations[currentLanguage];
 
-  document.documentElement.lang = currentLanguage;
+  if (!language) return;
 
-  document.getElementById("app-subtitle").textContent = t.subtitle;
+  document.getElementById("app-subtitle").textContent = language.subtitle;
 
-  document.getElementById("app-tagline").textContent = t.tagline;
+  document.getElementById("app-tagline").textContent = language.tagline;
 
-  document.getElementById("app-description").textContent = t.description;
+  document.getElementById("app-description").textContent = language.description;
 
-  document.getElementById("language-label").textContent = t.languageLabel;
+  document.getElementById("language-label").textContent = language.languageLabel;
 
-  document.getElementById("help-heading").textContent = t.helpHeading;
+  document.getElementById("help-heading").textContent = language.helpHeading;
 
-  document.getElementById("hospital-button").textContent = t.hospital;
+  document.getElementById("hospital-button").textContent = language.hospital;
 
-  document.getElementById("airport-button").textContent = t.airport;
+  document.getElementById("airport-button").textContent = language.airport;
 
-  document.getElementById("transport-button").textContent = t.transport;
+  document.getElementById("transport-button").textContent = language.transport;
 
-  document.getElementById("government-button").textContent = t.government;
+  document.getElementById("government-button").textContent = language.government;
 
-  document.getElementById("message").textContent = t.welcome;
+  const message = document.getElementById("message");
+
+  message.textContent = language.welcome;
 
 }
 
-document.addEventListener("DOMContentLoaded", function () {
+document.addEventListener("DOMContentLoaded", () => {
 
-  const selector = document.getElementById("language");
+  const languageSelector = document.getElementById("language");
 
-  if (selector) {
+  languageSelector.addEventListener("change", (event) => {
 
-    selector.addEventListener("change", function () {
+    currentLanguage = event.target.value;
 
-      currentLanguage = selector.value;
+    updateScreenLanguage();
 
-      updateScreenLanguage();
+  });
 
-    });
+  document.getElementById("hospital-button").addEventListener("click", () => showGuide("hospital"));
 
-  }
+  document.getElementById("airport-button").addEventListener("click", () => showGuide("airport"));
+
+  document.getElementById("transport-button").addEventListener("click", () => showGuide("transport"));
+
+  document.getElementById("government-button").addEventListener("click", () => showGuide("government"));
 
   updateScreenLanguage();
 
