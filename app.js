@@ -597,15 +597,25 @@ heading.textContent = placeIcons[place] + " " + guide[0];
 message.appendChild(heading);
   
 
-  guide.slice(1).forEach((step) => {
+  guide.slice(1).forEach((step, index) => {
 
-    const paragraph = document.createElement("p");
+  const paragraph = document.createElement("p");
 
-    paragraph.textContent = step;
+  const stepIcons = ["➡️", "🪪", "📄", "ℹ️", "⚠️"];
 
-    message.appendChild(paragraph);
+  paragraph.textContent =
 
-  });
+    stepIcons[index % stepIcons.length] + " " + step;
+
+  paragraph.style.fontSize = "16px";
+
+  paragraph.style.lineHeight = "1.7";
+
+  paragraph.style.margin = "12px 0";
+
+  message.appendChild(paragraph);
+
+});
 
   const backButton = document.createElement("button");
 
