@@ -603,9 +603,17 @@ message.appendChild(heading);
 
   const stepIcons = ["➡️", "🪪", "📄", "ℹ️", "⚠️"];
 
-  paragraph.textContent =
+  paragraph.textContent = `${stepIcons[index % stepIcons.length]} ${step}`;
 
-    stepIcons[index % stepIcons.length] + " " + step;
+  paragraph.style.fontSize = "16px";
+
+  paragraph.style.lineHeight = "1.7";
+
+  paragraph.style.margin = "12px 0";
+
+  message.appendChild(paragraph);
+
+});
 
   paragraph.style.fontSize = "16px";
 
