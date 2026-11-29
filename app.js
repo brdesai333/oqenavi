@@ -1,11 +1,6 @@
-
-
 const translations = {
-
   en: {
-
     subtitle: "GLOBAL LIFE NAVIGATOR",
-
     tagline: "Understand anywhere. Navigate everywhere.",
 
     description: "Simple step-by-step guidance for places, signs, documents and public services.",
@@ -46,9 +41,8 @@ const translations = {
     government: "સરકારી કચેરી",
 
     welcome: "સ્વાગત છે! માર્ગદર્શન માટે ઉપરનું સ્થળ પસંદ કરો."
-
   },
-
+back: "← સ્થળોની યાદીમાં પાછા જાઓ"
   hi: {
 
     subtitle: "वैश्विक जीवन मार्गदर्शक",
@@ -72,7 +66,7 @@ const translations = {
     welcome: "स्वागत है! मार्गदर्शन के लिए ऊपर कोई स्थान चुनें।"
 
   },
-
+back: "← स्थानों पर वापस जाएँ"
   es: {
 
     subtitle: "NAVEGADOR GLOBAL DE LA VIDA",
@@ -96,7 +90,7 @@ const translations = {
     welcome: "¡Bienvenido! Elige un lugar de arriba para recibir orientación paso a paso."
 
   },
-
+back: "← Volver a los lugares"
   fr: {
 
     subtitle: "NAVIGATEUR MONDIAL DE LA VIE",
@@ -120,7 +114,7 @@ const translations = {
     welcome: "Bienvenue ! Choisissez un lieu ci-dessus pour recevoir des conseils étape par étape."
 
   },
-
+back: "← Retour aux lieux"
   ar: {
 
     subtitle: "دليل الحياة العالمي",
@@ -144,7 +138,7 @@ const translations = {
     welcome: "مرحبًا! اختر مكانًا أعلاه للحصول على إرشادات خطوة بخطوة."
 
   }
-
+back: "← العودة إلى الأماكن"
 };
 
 const guides = {
