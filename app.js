@@ -1,15 +1,8 @@
-
-
 const translations = {
-
   en: {
-
     subtitle: "GLOBAL LIFE NAVIGATOR",
-
     tagline: "Understand anywhere. Navigate everywhere.",
-
     description: "Simple step-by-step guidance for places, signs, documents and public services.",
-
     languageLabel: "Choose your language",
 
     helpHeading: "Where do you need help?",
