@@ -1,7 +1,4 @@
-
-
-let currentLanguage = "en";
-
+let currentLanguage = "en"
 let currentPlace = null;
 
 function getText(id) {
