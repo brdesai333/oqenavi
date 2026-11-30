@@ -1,36 +1,47 @@
-OQENAVI — GLOBAL LIFE GUIDANCE
+OQENAVI — Global Life Guidance
+
 Understand anywhere. Navigate everywhere.
+
 Our Mission
-Help people worldwide understand unfamiliar places, signs, documents and public services through simple, step-by-step guidance in their own language.
+
+To help people understand unfamiliar places and everyday public services through simple, step-by-step guidance in their preferred language.
+
+Current Working Features
+
+* Hospital guidance
+* Airport guidance
+* Public transportation guidance
+* Government office guidance
+* Six language options: English, Gujarati, Hindi, Spanish, French, and Arabic
+* Arabic right-to-left language display
+* Back navigation to the main menu
+* Mobile-friendly design
+
 Our Vision
-A world where language barriers and limited literacy do not prevent anyone from accessing essential services.
-Core Features
-1. Camera-based sign and document understanding.
-2. Simple multilingual explanations.
-3. Voice guidance and spoken instructions.
-4. Hospital navigation.
-5. Airport and public transportation navigation.
-6. Government office guidance.
-7. Country-specific verified information.
-8. Accessible design for seniors and people with limited literacy.
-Initial Languages
-* English
-* Gujarati
-Designed for expansion to languages worldwide.
-Initial Demonstration
-Hospital registration navigation.
-Global Expansion
-The platform will support country-specific guidance, local languages, official information and cultural differences.
+
+A world where language barriers and unfamiliar systems do not prevent people from accessing essential services.
+
 Safety and Privacy
-* Never invent official procedures.
-* Clearly identify uncertain information.
-* Do not replace medical or legal professionals.
-* Protect personal information.
-* Keep emergency guidance accurate and locally verified.
+
+* Guidance is intended for general information and does not replace professional advice.
+* Users should verify official procedures with the relevant organization.
+* Emergency information must be checked against official local sources.
+* Personal information should be protected.
+
+Future Development
+
+Potential future features include camera-based sign and document understanding, voice guidance, and additional languages.
+
 Development Principles
-* Mobile-first.
-* Worldwide accessibility.
-* Free or low-cost development.
-* Simple user experience.
-* Safety, dignity and trust.
-Project Status: Initial development.
+
+* Free or low-cost access
+* Mobile-first design
+* Worldwide accessibility
+* Simple language
+* Safety, dignity, and trust
+
+Project Status
+
+The initial multilingual guidance website is live. Its four main guidance sections, language options, and navigation have been tested by the project owner.
+
+Website: https://brdesai333.github.io/oqenavi/
