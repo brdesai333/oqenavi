@@ -558,6 +558,14 @@ function showWelcome() {
 
   message.appendChild(welcome);
 
+  const mainMenu = document.getElementById("main-menu");
+
+  if (mainMenu) {
+
+    mainMenu.style.display = "block";
+
+  }
+
 }
 
 function showGuide(place) {
@@ -572,7 +580,13 @@ function showGuide(place) {
 
   if (!selectedGuide) return;
 
-  currentPlace = place;
+  const mainMenu = document.getElementById("main-menu");
+
+if (mainMenu) {
+
+  mainMenu.style.display = "none";
+
+}
 
   message.innerHTML = "";
 
