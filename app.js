@@ -545,7 +545,13 @@ function getText(id) {
 function showWelcome() {
 
   currentPlace = null;
+const mainMenu = document.getElementById("main-menu");
 
+if (mainMenu) {
+
+  mainMenu.style.display = "block";
+
+}
   const message = document.getElementById("message");
 
   if (!message) return;
@@ -691,7 +697,13 @@ function updateScreenLanguage() {
   if (currentPlace) {
 
     showGuide(currentPlace);
+const mainMenu = document.getElementById("main-menu");
 
+if (mainMenu) {
+
+  mainMenu.style.display = "none";
+
+}
   } else {
 
     showWelcome();
