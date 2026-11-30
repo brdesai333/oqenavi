@@ -1,4 +1,4 @@
-WALK WITH ME — GLOBAL LIFE NAVIGATOR
+OQENAVI — GLOBAL LIFE GUIDANCE
 Understand anywhere. Navigate everywhere.
 Our Mission
 Help people worldwide understand unfamiliar places, signs, documents and public services through simple, step-by-step guidance in their own language.
