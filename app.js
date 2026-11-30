@@ -1,33 +1,17 @@
-
-
 const translations = {
-
   en: {
-
-    subtitle: "GLOBAL LIFE NAVIGATOR",
-
+  subtitle: "GLOBAL LIFE GUIDANCE",
     tagline: "Understand anywhere. Navigate everywhere.",
-
     description: "Simple step-by-step guidance for places, signs, documents and public services.",
-
     languageLabel: "Choose your language",
-
     helpHeading: "Where do you need help?",
-
     hospital: "🏥 Hospital",
-
     airport: "✈️ Airport",
-
     transport: "🚌 Public Transportation",
-
     government: "🏛️ Government Office",
-
     welcome: "Welcome! Choose a place to see simple guidance.",
-
     back: "← Back",
-
     emergency: "⚠️ If you need urgent help, immediately tell staff or contact your local emergency service.",
-
     sections: ["Getting Started", "What You Need", "Finding Your Way", "Important Tips", "Next Steps"]
 
   },
