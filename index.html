@@ -84,5 +84,18 @@ onclick="showGuide('hospital')"
     </div>
   </main>
   <script src="app.js?v=28"></script>
+  <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    navigator.serviceWorker.register("./sw.js")
+      .then(function () {
+        console.log("OQENAVI app is ready");
+      })
+      .catch(function (error) {
+        console.log("App setup error:", error);
+      });
+  });
+}
+</script>
 </body>
 </html>
