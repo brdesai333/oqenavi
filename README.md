@@ -28,4 +28,5 @@ Development Principles
 * Safety, dignity, and trust
 Project Status
 The initial multilingual guidance website is live. Its four main guidance sections, language options, and navigation have been tested by the project owner.
-Website: https://brdesai333.github.io/oqenavi/
+Website:
+https://oqenavi-global.github.io/oqenavi/
