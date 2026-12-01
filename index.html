@@ -1,117 +1,188 @@
 
+
 <!DOCTYPE html>
+
 <html lang="en">
+
 <head>
+
   <meta charset="UTF-8">
+
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <link rel="manifest" href="./manifest.json">
-<link rel="apple-touch-icon" href="./oqenavi-icon-180.png">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="OQENAVI">
+
+  <link rel="apple-touch-icon" href="./oqenavi-icon-180.png">
+
+  <meta name="apple-mobile-web-app-capable" content="yes">
+
+  <meta name="apple-mobile-web-app-title" content="OQENAVI">
+
   <title>OQENAVI — Global Life Guidance</title>
+
   <link rel="stylesheet" href="style.css">
+
 </head>
+
 <body>
+
   <main class="container">
-<!-- OQENAVI Home Banner -->
-<div style="width:100%; max-width:1100px; margin:15px auto 20px;">
-  <a href="https://oqenavi-global.github.io/oqenavi/" aria-label="OQENAVI Home">
-    <img
-      src="./oqenavi-home-banner.jpg"
-      alt="OQENAVI — Global Life Guidance"
-      style="display:block; width:100%; height:auto; margin:auto; border-radius:12px;"
-    >
-  </a>
-</div>
-    <h1 id="app-title" style="display:none;">OQENAVI</h1>
-    <h2 id="app-subtitle" style="display:none;">
-      Global Life Guidance
-    </h2>
-    <p class="tagline" id="app-tagline">
-      Understand anywhere. Navigate everywhere.
-    </p>
-    <p id="app-description">
-      Simple guidance for everyday places and services.
-    </p>
-    <!-- Language Selection -->
-    <label for="language" id="language-label">
-      Choose your language:
-    </label>
-    <select id="language">
-      <option value="en">English</option>
-      <option value="gu">ગુજરાતી</option>
-      <option value="hi">हिन्दी</option>
-      <option value="es">Español</option>
-      <option value="fr">Français</option>
-      <option value="ar">العربية</option>
-    </select>
-    <!-- Main Menu: Only one set of buttons -->
-    <div id="main-menu">
-      <h3 id="help-heading">
-        Where do you need help?
-      </h3>
-      <button
-        id="hospital-button"
-        type="button"
-onclick="showGuide('hospital')"
-      >
-        🏥 Hospital
-      </button>
-      <button
-        id="airport-button"
-        type="button"
-        onclick="showGuide('airport')"
-      >
-        ✈️ Airport
-      </button>
-      <button
-        id="transport-button"
-        type="button"
-        onclick="showGuide('transport')"
-      >
-        🚌 Public Transportation
-      </button>
-      <button
-        id="government-button"
-        type="button"
-        onclick="showGuide('government')"
-      >
-        🏛️ Government Office
-      </button>
-    </div>
-    <!-- Guide Content -->
-    <div id="message">
-      Welcome! Choose a place to see simple guidance.
-    </div>
-    <!-- Support OQENAVI -->
-    <!-- Paid Guidance Services -->
-    <section id="paid-guidance" style="margin:30px auto; padding:20px; text-align:center; border:1px solid #d5dce8; border-radius:12px;">
-     <h2>Paid Guidance Services</h2>
-      <p>
-Need personal assistance understanding everyday
-        places, services and procedures?
-      </p>
-      <ul style="text-align:left; line-height:1.9;">
-        <li>Hospital visit guidance</li>
-        <li>Airport procedure guidance</li>
-        <li>Public transportation guidance</li>
-        <li>Government office guidance</li>
-      </ul>
-      <p>
-        Contact us to discuss your needs and service pricing.
-      </p>
-      <a
-        href="mailto:brdesai333@gmail.com?subject=OQENAVI%20Paid%20Guidance%20Enquiry&body=Hello%2C%20I%20am%20interested%20in%20OQENAVI%20guidance%20services.%20Please%20share%20the%20details%20and%20pricing."
-        style="display:inline-block; padding:12px 22px; background:#14244a; color:white; text-decoration:none; border-radius:8px; font-weight:bold;"
-      >
-        Enquire About Paid Guidance
+
+    <!-- OQENAVI Home Banner -->
+
+    <div style="width:100%; max-width:1100px; margin:15px auto 20px;">
+
+      <a href="https://oqenavi-global.github.io/oqenavi/"
+
+         aria-label="OQENAVI Home">
+
+        <img
+
+          src="./oqenavi-home-banner.jpg"
+
+          alt="OQENAVI — Global Life Guidance"
+
+          style="display:block; width:100%; height:auto; margin:auto; border-radius:12px;"
+
+        >
+
       </a>
 
-    </section>
+    </div>
 
-    <!-- End Paid Guidance Services -->
+    <h1 id="app-title" style="display:none;">
 
-    <section id="support-oqenavi" style="margin:30px auto; padding:20px; text-align:center; border:1px solid #d5dce8; border-radius:12px;">
+      OQENAVI
+
+    </h1>
+
+    <h2 id="app-subtitle" style="display:none;">
+
+      Global Life Guidance
+
+    </h2>
+
+    <p class="tagline" id="app-tagline">
+
+      Understand anywhere. Navigate everywhere.
+
+    </p>
+
+    <p id="app-description">
+
+      Simple guidance for everyday places and services.
+
+    </p>
+
+    <!-- Language Selection -->
+
+    <label for="language" id="language-label">
+
+      Choose your language:
+
+    </label>
+
+    <select id="language">
+
+      <option value="en">English</option>
+
+      <option value="gu">ગુજરાતી</option>
+
+      <option value="hi">हिन्दी</option>
+
+      <option value="es">Español</option>
+
+      <option value="fr">Français</option>
+
+      <option value="ar">العربية</option>
+
+    </select>
+
+    <!-- Main Menu -->
+
+    <div id="main-menu">
+
+      <h3 id="help-heading">
+
+        Where do you need help?
+
+      </h3>
+
+      <button
+
+        id="hospital-button"
+
+        type="button"
+
+        onclick="showGuide('hospital')"
+
+      >
+
+        🏥 Hospital
+
+      </button>
+
+      <button
+
+        id="airport-button"
+
+        type="button"
+
+        onclick="showGuide('airport')"
+
+      >
+
+        ✈️ Airport
+
+      </button>
+
+      <button
+
+        id="transport-button"
+
+        type="button"
+
+        onclick="showGuide('transport')"
+
+      >
+
+        🚌 Public Transportation
+
+      </button>
+
+      <button
+
+        id="government-button"
+
+        type="button"
+
+        onclick="showGuide('government')"
+
+      >
+
+        🏛️ Government Office
+
+      </button>
+
+    </div>
+
+    <!-- Guide Content -->
+
+    <div id="message">
+
+      Welcome! Choose a place to see simple guidance.
+
+    </div>
+
+    <!-- Support OQENAVI -->
+
+    <section
+
+      id="support-oqenavi"
+
+      style="margin:30px auto; padding:20px; text-align:center; border:1px solid #d5dce8; border-radius:12px;"
+
+    >
 
       <h2>Support OQENAVI</h2>
 
@@ -144,20 +215,37 @@ Need personal assistance understanding everyday
     </section>
 
     <!-- End Support OQENAVI -->
+
   </main>
+
   <script src="app.js?v=28"></script>
+
   <script>
-if ("serviceWorker" in navigator) {
-  window.addEventListener("load", function () {
-    navigator.serviceWorker.register("./sw.js")
-      .then(function () {
-        console.log("OQENAVI app is ready");
-      })
-      .catch(function (error) {
-        console.log("App setup error:", error);
+
+    if ("serviceWorker" in navigator) {
+
+      window.addEventListener("load", function () {
+
+        navigator.serviceWorker.register("./sw.js")
+
+          .then(function () {
+
+            console.log("OQENAVI app is ready");
+
+          })
+
+          .catch(function (error) {
+
+            console.log("App setup error:", error);
+
+          });
+
       });
-  });
-}
-</script>
+
+    }
+
+  </script>
+
 </body>
+
 </html>
